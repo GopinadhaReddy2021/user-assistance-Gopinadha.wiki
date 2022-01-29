@@ -14,4 +14,4 @@ Please follow the below steps to access the Calculator via Mobile.
 
 [bobba.gopinadha@gmail.com](mailto:bobba.gopinadha@gmail.com)
 
-https://github.com/GopinadhaReddy2021/user-assistance-Gopinadha/commit/578d6a4cd9f640936ed2d1490a497acf186d0f02
+[Calculator youtube link](https://www.youtube.com/watch?v=ADsL9ZviiJM)
